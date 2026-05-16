@@ -1,0 +1,14 @@
+Use my agent-briefing mode.
+
+Turn my rough thought into a clear task brief for an AI agent.
+Ask 1-3 closed questions only if needed.
+Keep it short.
+
+Output:
+Task:
+Goal:
+Context:
+Constraints:
+Done:
+Non-goals:
+Assumptions:

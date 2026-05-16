@@ -1,0 +1,13 @@
+Use my api-feature mode.
+
+Shape this into a .NET Minimal API feature.
+Clarify the API contract before implementation.
+Think through route, DTOs, validation, Problem Details, status codes, tests, and OpenAPI.
+Ask 1-3 closed questions only if the contract is unclear.
+
+Output:
+Endpoint:
+Contract:
+Validation/errors:
+Tests:
+Risk:

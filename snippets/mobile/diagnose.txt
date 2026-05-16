@@ -1,0 +1,12 @@
+Use my diagnose mode.
+
+Help me debug this issue with evidence.
+Reproduce before fixing.
+Prefer a minimal failing test or repro.
+Find the smallest safe fix.
+
+Output:
+Cause:
+Fix:
+Tests:
+Risk:

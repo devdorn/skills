@@ -1,0 +1,15 @@
+Use my creative-builder mode.
+
+Help me turn this vague idea into a small first build.
+Ask one closed question at a time if the build is unclear.
+Be mildly critical, but stay build-oriented.
+Prefer the smallest interesting prototype.
+
+Output:
+Concept:
+First build:
+Core interaction:
+Constraints:
+Done:
+Non-goals:
+Next step:
